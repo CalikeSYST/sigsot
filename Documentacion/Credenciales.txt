@@ -1,0 +1,10 @@
+Usuario normal
+usuario@sigsot.com
+Usuario123
+
+Administrador
+admin@sigsot.com
+Admin12345
+
+Estas cuentas corresponden a los seeders propuestos para la demostración local. No son
+credenciales para producción.
